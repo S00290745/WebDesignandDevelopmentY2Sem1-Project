@@ -1,8 +1,25 @@
-html,
+:root {
+    --primary: #171717;
+    --background: #ffffff;
+    --accent: #e6dfd5;
+    --secondary: #595959;
+    --font-main: Arial, sans-serif;
+    --spacing: 1rem;
+}
+
 body {
-    width: 90%;
-    margin: 0 auto;
-    padding: 0px;
+    margin: 0;
+    background-color: var(--background);
+    color: var(--primary);
+    font-family: var(--font-main);
+}
+
+.brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary);
+    text-decoration: none;
+    text-transform: uppercase;
 }
 
 nav ul {
@@ -26,9 +43,6 @@ nav ul li a:hover {
     background-color: rgb(100, 0, 27);
 }
 
-p {
-    color: blue;
-}
 
 
 
