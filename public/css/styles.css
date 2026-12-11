@@ -82,3 +82,9 @@ footer p {
     color: var(--secondary);
     margin-bottom: var(--spacing);
 }
+
+.card-img-top {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    background-color: var(--accent);
+}
