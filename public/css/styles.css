@@ -185,3 +185,10 @@ footer p {
     background-color: var(--secondary);
     color: var(--background);
 }
+
+/* Checkout styling */
+.checkout-summary {
+    background-color: var(--accent);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
