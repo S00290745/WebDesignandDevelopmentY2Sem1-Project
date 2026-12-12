@@ -203,3 +203,15 @@ footer p {
     font-weight: bold;
     margin-bottom: 1rem;
 }
+
+.contact-info {
+    background-color: var(--accent);
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+#contact-message {
+    margin-top: 1.5rem;
+    font-weight: bold;
+    color: var(--primary);
+}
