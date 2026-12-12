@@ -192,3 +192,14 @@ footer p {
     padding: 1.5rem;
     border-radius: 8px;
 }
+
+.about-section {
+    background-color: var(--accent);
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.about-section h2 {
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
