@@ -1,8 +1,91 @@
 <main>
+
     <section class="hero">
-        <p>THE ESSENTIAL COLLECTION</p>
-        <h1>Style That Speaks.</h1>
-        <p>Modern streetwear. Everyday comfort. Timeless style.</p>
-        <a href="/shop" class="btn btn-dark">Shop Now</a>
+
+        <div class="hero-content">
+
+            <p>THE ESSENTIAL COLLECTION</p>
+
+            <h1>Style That Speaks.</h1>
+
+            <p>Modern streetwear. Everyday comfort. Timeless style.</p>
+
+            <a href="/shop" class="btn btn-dark">Shop Now</a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="/images/hero.webp"
+                 alt="Model wearing a black T-shirt and sunglasses against a metal wall"
+                 class="img-fluid">
+
+        </div>
+
     </section>
+
+
+    <section class="container py-5">
+
+        <h2 class="text-center fw-bold mb-3">
+            Featured Products
+        </h2>
+
+        <p class="text-center mb-5">
+            Discover our everyday streetwear essentials.
+        </p>
+
+        <div class="row g-4">
+
+            {{#each featuredProducts}}
+
+            <article class="col-12 col-sm-6 col-lg-4">
+
+                <div class="card h-100">
+
+                    <img src="{{image}}"
+                         alt="{{alt}}"
+                         class="card-img-top img-fluid">
+
+                    <div class="card-body">
+
+                        <h3 class="h5">{{name}}</h3>
+
+                        <p class="text-muted">{{category}}</p>
+
+                        <p class="fw-bold">{{euro price}}</p>
+
+                        <a href="/product/{{id}}"
+                           class="btn btn-outline-dark">
+                            View Product
+                        </a>
+
+                        <button type="button"
+                                class="btn btn-dark"
+                                data-add-to-cart="{{id}}">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+            {{/each}}
+
+        </div>
+
+        <p data-cart-message aria-live="polite"></p>
+
+        <div class="text-center mt-5">
+
+            <a href="/shop" class="btn btn-outline-dark">
+                View All Products
+            </a>
+
+        </div>
+
+    </section>
+
 </main>

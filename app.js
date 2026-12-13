@@ -37,7 +37,8 @@ app.get('/', (req, res) => {
   const state = { home: true };
   const head = { title: 'Home - KM Clothing' };
 
-  res.render('index', { state, head });
+  const featuredProducts = products.slice(0, 3);
+  res.render('index', { state, head, featuredProducts });
 });
 
 // ---------- About page ----------
