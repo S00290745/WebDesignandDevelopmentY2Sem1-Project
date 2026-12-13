@@ -215,3 +215,16 @@ footer p {
     font-weight: bold;
     color: var(--primary);
 }
+
+.auth-form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: var(--accent);
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.auth-form a {
+    color: var(--primary);
+    font-weight: bold;
+}

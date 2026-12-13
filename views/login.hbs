@@ -1,0 +1,51 @@
+<main class="container py-5">
+
+    <section class="auth-form">
+
+        <h1 class="text-center fw-bold mb-4">Login</h1>
+
+        <p class="text-center mb-4">
+            Welcome back to KM Clothing.
+        </p>
+
+        <p class="text-center small">
+            Demonstration only. Please do not enter real credentials.
+        </p>
+
+        <form id="login-form" method="post">
+
+            <div class="mb-3">
+                <label for="loginEmail" class="form-label">
+                    Email Address
+                </label>
+
+                <input type="email" id="loginEmail" name="email"
+                       class="form-control" autocomplete="email" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="loginPassword" class="form-label">
+                    Password
+                </label>
+
+                <input type="password" id="loginPassword" name="password"
+                       class="form-control" autocomplete="current-password" required>
+            </div>
+
+            <button type="submit" class="btn btn-dark w-100">
+                Login
+            </button>
+
+        </form>
+
+        <p class="text-center mt-4">
+            Don't have an account?
+            <a href="/register">Register here</a>
+        </p>
+
+        <p id="login-message" aria-live="polite"></p>
+
+    </section>
+
+</main>
+<script src="/js/auth.js" defer></script>

@@ -1,0 +1,69 @@
+<main class="container py-5">
+
+    <section class="auth-form">
+
+        <h1 class="text-center fw-bold mb-4">Register</h1>
+
+        <p class="text-center mb-4">
+            Create your KM Clothing account.
+        </p>
+
+        <p class="text-center small">
+            Demonstration only. Please do not enter real credentials.
+        </p>
+
+        <form id="register-form" method="post">
+
+            <div class="mb-3">
+                <label for="registerName" class="form-label">
+                    Full Name
+                </label>
+
+                <input type="text" id="registerName" name="fullName"
+                       class="form-control" autocomplete="name" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="registerEmail" class="form-label">
+                    Email Address
+                </label>
+
+                <input type="email" id="registerEmail" name="email"
+                       class="form-control" autocomplete="email" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="registerPassword" class="form-label">
+                    Password
+                </label>
+
+                <input type="password" id="registerPassword" name="password"
+                       class="form-control" autocomplete="new-password" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="confirmPassword" class="form-label">
+                    Confirm Password
+                </label>
+
+                <input type="password" id="confirmPassword" name="confirmPassword"
+                       class="form-control" autocomplete="new-password" required>
+            </div>
+
+            <button type="submit" class="btn btn-dark w-100">
+                Register
+            </button>
+
+        </form>
+
+        <p class="text-center mt-4">
+            Already have an account?
+            <a href="/login">Login here</a>
+        </p>
+
+        <p id="register-message" aria-live="polite"></p>
+
+    </section>
+
+</main>
+<script src="/js/auth.js" defer></script>

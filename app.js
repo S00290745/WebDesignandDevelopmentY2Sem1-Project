@@ -101,6 +101,24 @@ app.get('/checkout', (req, res) => {
   res.render('checkout', { state, head });
 });
 
+// ---------- Login page ----------
+
+app.get('/login', (req, res) => {
+  const state = { login: true };
+  const head = { title: 'Login - KM Clothing' };
+
+  res.render('login', { state, head });
+});
+
+// ---------- Register page ----------
+
+app.get('/register', (req, res) => {
+  const state = { register: true };
+  const head = { title: 'Register - KM Clothing' };
+
+  res.render('register', { state, head });
+});
+
 // ---------- Product API ----------
 
 // Returns product data for the shopping cart and checkout
